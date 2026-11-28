@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10100f">
+  <meta
+    name="description"
+    content="Explore the Cafe Zorko digital menu — fresh bites, bold flavours, and good vibes."
+  >
+
+  <title>Cafe Zorko | Fresh Bites, Bold Vibes</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="Cafe Zorko home">
+        <span class="brand-mark" aria-hidden="true">Z</span>
+        <span class="brand-text">
+          <strong>CAFE <span>ZORKO</span></strong>
+          <small>FRESH BITES. BOLD VIBES.</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <a class="header-cta" href="#menu">
+        View menu <span aria-hidden="true">↘</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Good mood, served daily</p>
+
+        <h1>
+          Come hungry.<br>
+          <span>Leave happy.</span>
+        </h1>
+
+        <p class="hero-description">
+          Comfort-food favourites, little pick-me-ups, and bold flavours
+          worth coming back for. Welcome to Cafe Zorko.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button-primary" href="#menu">
+            Explore the menu <span aria-hidden="true">↘</span>
+          </a>
+
+          <div class="service-note">
+            <span class="service-dot" aria-hidden="true"></span>
+            <span>Dine-in <i>•</i> takeaway <i>•</i> good vibes</span>
+          </div>
+        </div>
+
+        <p class="hero-footnote">
+          <span aria-hidden="true">✦</span>
+          Big flavour, no boring bites.
+        </p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-orbit" aria-hidden="true"></div>
+
+        <div class="hero-photo-wrap">
+          <img
+            class="hero-photo"
+            src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+            alt="A Cafe Zorko-style burger with fresh toppings"
+          >
+        </div>
+
+        <div class="hero-sticker" aria-hidden="true">
+          <span>GOOD</span>
+          <strong>FOOD</strong>
+          <span>GOOD MOOD</span>
+        </div>
+
+        <div class="hero-label" aria-hidden="true">
+          <span>THE</span>
+          <strong>ZORKO</strong>
+          <span>FAVOURITE</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefit-strip" aria-label="Cafe highlights">
+      <div class="shell benefit-grid">
+        <div class="benefit-item">
+          <span class="benefit-symbol" aria-hidden="true">✦</span>
+          <span>Big, bold flavours</span>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-symbol" aria-hidden="true">✳</span>
+          <span>Made for good company</span>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-symbol" aria-hidden="true">↗</span>
+          <span>Something for every craving</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section shell" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">The Cafe Zorko menu</p>
+          <h2>Good things <span>are cooking.</span></h2>
+          <p class="section-intro">
+            Take a look around and find your next favourite.
+          </p>
+        </div>
+
+        <label class="search-box">
+          <span class="sr-only">Search the menu</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.3"></circle>
+            <path d="m15.5 15.5 4.2 4.2"></path>
+          </svg>
+          <input
+            id="menuSearch"
+            type="search"
+            placeholder="Search the menu"
+            autocomplete="off"
+          >
+        </label>
+      </div>
+
+      <div class="filter-row">
+        <div class="filter-list" id="filterList" role="group" aria-label="Filter menu by category">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+        </div>
+
+        <p class="result-count" id="resultCount" aria-live="polite">Loading menu…</p>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"></div>
+
+      <p class="empty-state" id="emptyState" hidden>
+        No dishes found. Try another search or category.
+      </p>
+
+      <p class="menu-note" id="menuNote">
+        Prices shown in ₹. Please ask our team about ingredients and allergens.
+      </p>
+    </section>
+
+    <section class="about-section shell" id="about">
+      <div class="about-copy">
+        <p class="eyebrow">The Cafe Zorko feeling</p>
+        <h2>Good food.<br><span>Better company.</span></h2>
+        <p>
+          Whether it’s a quick coffee, a bite with friends, or something
+          sweet to end the day, there’s always room for one more good moment.
+        </p>
+        <a class="text-link" href="#menu">
+          Find your next favourite <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <div class="about-card">
+        <span class="about-card__icon" aria-hidden="true">✦</span>
+        <p class="eyebrow">Your kind of place</p>
+        <h3>Stay for one bite.<br>Stay for the whole vibe.</h3>
+        <p>
+          Fresh favourites, a welcoming table, and good things to share.
+          That’s the Cafe Zorko way.
+        </p>
+        <div class="about-pills">
+          <span>Made with care</span>
+          <span>Served with a smile</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-main">
+      <a class="brand" href="#home" aria-label="Cafe Zorko back to top">
+        <span class="brand-mark" aria-hidden="true">Z</span>
+        <span class="brand-text">
+          <strong>CAFE <span>ZORKO</span></strong>
+          <small>FRESH BITES. BOLD VIBES.</small>
+        </span>
+      </a>
+
+      <div class="footer-qr">
+        <p>Cafe owner? Make a QR for your tables.</p>
+        <button class="qr-button" id="qrOpen" type="button">
+          <span aria-hidden="true">▦</span> Generate table QR
+        </button>
+      </div>
+    </div>
+
+    <div class="shell footer-bottom">
+      <span>© <span id="year">2025</span> Cafe Zorko</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <dialog class="qr-dialog" id="qrDialog" aria-labelledby="qrTitle">
+    <div class="qr-dialog__content">
+      <button class="qr-close" id="qrClose" type="button" aria-label="Close QR window">×</button>
+
+      <p class="eyebrow">Cafe Zorko table QR</p>
+      <h2 id="qrTitle">Ready for your tables.</h2>
+      <p class="qr-description">
+        This QR code opens the current Cafe Zorko menu page.
+      </p>
+
+      <div class="qr-frame">
+        <img id="qrImage" src="" alt="QR code that opens the Cafe Zorko digital menu">
+      </div>
+
+      <code class="qr-target" id="qrTarget"></code>
+
+      <a
+        class="qr-image-link"
+        id="qrImageLink"
+        href="#"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Open QR image to save or print ↗
+      </a>
+
+      <p class="qr-note">
+        Host this page online before printing the QR code. QR preview requires an internet connection.
+      </p>
+    </div>
+  </dialog>
+
+  <script>
+    const grid = document.getElementById("menuGrid");
+    const filterList = document.getElementById("filterList");
+    const searchInput = document.getElementById("menuSearch");
+    const resultCount = document.getElementById("resultCount");
+    const emptyState = document.getElementById("emptyState");
+
+    let menuData = null;
+    let activeCategory = "all";
+
+    function esc(value) {
+      return String(value ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+    }
+
+    async function loadMenuData() {
+      try {
+        const response = await fetch("menu-data.json", { cache: "no-store" });
+        if (!response.ok) throw new Error("Not found");
+        return await response.json();
+      } catch (error) {
+        try {
+          const saved = localStorage.getItem("zorkoMenuData");
+          if (saved) return JSON.parse(saved);
+        } catch (localError) {
+          /* ignore */
+        }
+        return null;
+      }
+    }
+
+    function applySettings(settings) {
+      const name = String(settings.cafeName || "").trim();
+
+      if (name) {
+        const words = name.split(/\s+/);
+        const last = esc(words.pop());
+        const nameHtml = `${esc(words.join(" "))} <span>${last}</span>`.trim();
+
+        document.querySelectorAll(".brand-text strong").forEach((el) => {
+          el.innerHTML = nameHtml;
+        });
+
+        document.title = `${name} | ${settings.tagline || "Menu"}`;
+      }
+
+      if (settings.tagline) {
+        document.querySelectorAll(".brand-text small").forEach((el) => {
+          el.textContent = settings.tagline;
+        });
+      }
+
+      if (settings.heroImage) {
+        const heroPhoto = document.querySelector(".hero-photo");
+        if (heroPhoto) heroPhoto.src = settings.heroImage;
+      }
+
+      if (settings.menuNote) {
+        document.getElementById("menuNote").textContent = settings.menuNote;
+      }
+    }
+
+    function renderFilters() {
+      const categories = ["all", ...menuData.categories];
+
+      filterList.innerHTML = categories
+        .map((category, index) => `
+          <button
+            class="filter-btn${index === 0 ? " is-active" : ""}"
+            type="button"
+            data-filter="${esc(category)}"
+            aria-pressed="${index === 0}"
+          >${category === "all" ? "All" : esc(category)}</button>
+        `)
+        .join("");
+    }
+
+    function renderCards() {
+      const currency = esc(menuData.settings.currency || "₹");
+
+      grid.innerHTML = menuData.items
+        .map((item) => {
+          const available = item.available !== false;
+          const imageStyle = available ? "" : ' style="opacity:.45;filter:grayscale(.5)"';
+          const tag =
+            available && item.tag
+              ? `<span class="dish-tag">${esc(item.tag)}</span>`
+              : "";
+          const soldOut = available ? "" : `<span class="dish-tag">SOLD OUT</span>`;
+
+          return `
+            <article class="menu-card" data-category="${esc(item.category)}">
+              <div class="menu-card__image">
+                <img
+                  src="${esc(item.image)}"
+                  alt="${esc(item.name)}"
+                  loading="lazy"${imageStyle}
+                >
+                ${tag}${soldOut}
+              </div>
+              <div class="menu-card__body">
+                <div class="menu-card__top">
+                  <div>
+                    <h3>${esc(item.name)}</h3>
+                    <p>${esc(item.description)}</p>
+                  </div>
+                  <strong class="menu-price">${currency}${esc(item.price)}</strong>
+                </div>
+                <div class="menu-card__bottom">
+                  <span class="food-type">
+                    <span class="food-mark${item.veg ? "" : " food-mark--nonveg"}"></span>
+                    ${item.veg ? "Veg" : "Non-veg"}
+                  </span>
+                  <span class="card-extra">${esc(item.badge || "")}</span>
+                </div>
+              </div>
+            </article>`;
+        })
+        .join("");
+    }
+
+    function updateMenu() {
+      const cards = [...grid.querySelectorAll(".menu-card")];
+      const searchTerm = searchInput.value.trim().toLowerCase();
+      let visibleCount = 0;
+
+      cards.forEach((card) => {
+        const categoryMatches =
+          activeCategory === "all" || card.dataset.category === activeCategory;
+        const searchMatches = card.textContent.toLowerCase().includes(searchTerm);
+        const shouldShow = categoryMatches && searchMatches;
+
+        card.hidden = !shouldShow;
+
+        if (shouldShow) {
+          visibleCount += 1;
+        }
+      });
+
+      resultCount.textContent =
+        `${visibleCount} ${visibleCount === 1 ? "dish" : "dishes"}`;
+      emptyState.hidden = visibleCount !== 0;
+    }
+
+    filterList.addEventListener("click", (event) => {
+      const button = event.target.closest(".filter-btn");
+      if (!button) return;
+
+      activeCategory = button.dataset.filter;
+
+      filterList.querySelectorAll(".filter-btn").forEach((item) => {
+        const isActive = item === button;
+        item.classList.toggle("is-active", isActive);
+        item.setAttribute("aria-pressed", String(isActive));
+      });
+
+      updateMenu();
+    });
+
+    searchInput.addEventListener("input", updateMenu);
+
+    const qrDialog = document.getElementById("qrDialog");
+    const qrImage = document.getElementById("qrImage");
+    const qrTarget = document.getElementById("qrTarget");
+    const qrImageLink = document.getElementById("qrImageLink");
+
+    document.getElementById("qrOpen").addEventListener("click", () => {
+      const menuUrl = new URL(window.location.href);
+      menuUrl.search = "";
+      menuUrl.hash = "";
+
+      const qrServiceUrl = new URL("https://api.qrserver.com/v1/create-qr-code/");
+      qrServiceUrl.searchParams.set("size", "360x360");
+      qrServiceUrl.searchParams.set("margin", "12");
+      qrServiceUrl.searchParams.set("data", menuUrl.href);
+
+      qrImage.src = qrServiceUrl.toString();
+      qrImageLink.href = qrServiceUrl.toString();
+      qrTarget.textContent = menuUrl.href;
+
+      qrDialog.showModal();
+    });
+
+    document.getElementById("qrClose").addEventListener("click", () => {
+      qrDialog.close();
+    });
+
+    qrDialog.addEventListener("click", (event) => {
+      if (event.target === qrDialog) {
+        qrDialog.close();
+      }
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    async function init() {
+      menuData = await loadMenuData();
+
+      if (!menuData || !Array.isArray(menuData.items)) {
+        grid.innerHTML = `
+          <p class="empty-state">
+            We couldn't load the menu right now. Please check your internet
+            connection and refresh the page.
+          </p>`;
+        resultCount.textContent = "—";
+        return;
+      }
+
+      menuData.settings = menuData.settings || {};
+      applySettings(menuData.settings);
+      renderFilters();
+      renderCards();
+      updateMenu();
+    }
+
+    init();
+  </script>
+</body>
+</html>

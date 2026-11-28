@@ -1,0 +1,158 @@
+{
+  "settings": {
+    "cafeName": "Cafe Zorko",
+    "tagline": "Fresh bites. Bold vibes.",
+    "currency": "₹",
+    "heroImage": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1100&q=85",
+    "menuNote": "Prices shown in ₹. Please ask our team about ingredients and allergens."
+  },
+  "categories": ["Bites", "Burgers", "Pizza", "Drinks", "Desserts"],
+  "items": [
+    {
+      "id": "item-01",
+      "name": "Loaded Peri-Peri Fries",
+      "description": "Golden fries, peri-peri seasoning, and our house dip.",
+      "price": 169,
+      "category": "Bites",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=85",
+      "tag": "CROWD PLEASER",
+      "badge": "Crispy & spicy",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-02",
+      "name": "Crispy Chicken Bites",
+      "description": "Juicy chicken bites with a cool, creamy dip.",
+      "price": 219,
+      "category": "Bites",
+      "image": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=900&q=85",
+      "tag": "CRUNCHY PICK",
+      "badge": "Made for sharing",
+      "veg": false,
+      "available": true
+    },
+    {
+      "id": "item-03",
+      "name": "Paneer Tikka Wrap",
+      "description": "Spiced paneer, crunchy vegetables, and mint chutney.",
+      "price": 229,
+      "category": "Bites",
+      "image": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=900&q=85",
+      "tag": "FRESH FAVOURITE",
+      "badge": "A satisfying bite",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-04",
+      "name": "Zorko Crunch Burger",
+      "description": "Crispy veggie patty, melty cheese, and Zorko sauce.",
+      "price": 249,
+      "category": "Burgers",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85",
+      "tag": "ZORKO SIGNATURE",
+      "badge": "House favourite",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-05",
+      "name": "Smoky BBQ Chicken Burger",
+      "description": "Grilled chicken, smoky BBQ sauce, and crisp lettuce.",
+      "price": 299,
+      "category": "Burgers",
+      "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=85",
+      "tag": "BESTSELLER",
+      "badge": "Smoky & savoury",
+      "veg": false,
+      "available": true
+    },
+    {
+      "id": "item-06",
+      "name": "Double Cheese Veg Burger",
+      "description": "Spiced veggie patty, double cheese, and tangy mayo.",
+      "price": 279,
+      "category": "Burgers",
+      "image": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=900&q=85",
+      "tag": "CHEESY FAVOURITE",
+      "badge": "Extra cheesy",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-07",
+      "name": "Margherita Melt",
+      "description": "Tomato, mozzarella, and basil on a crisp base.",
+      "price": 299,
+      "category": "Pizza",
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85",
+      "tag": "A CLASSIC",
+      "badge": "Simple & lovely",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-08",
+      "name": "Firecracker Chicken Pizza",
+      "description": "Smoky chicken, peppers, chilli, and mozzarella.",
+      "price": 379,
+      "category": "Pizza",
+      "image": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=85",
+      "tag": "A LITTLE HEAT",
+      "badge": "For spice lovers",
+      "veg": false,
+      "available": true
+    },
+    {
+      "id": "item-09",
+      "name": "Iced Cafe Latte",
+      "description": "Espresso and chilled milk, poured over ice.",
+      "price": 169,
+      "category": "Drinks",
+      "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=85",
+      "tag": "CHILLED PICK",
+      "badge": "Coffee break ready",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-10",
+      "name": "Mango Sunshine Cooler",
+      "description": "Ripe mango, citrus, and a little sparkle.",
+      "price": 149,
+      "category": "Drinks",
+      "image": "https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=900&q=85",
+      "tag": "FRUITY FAVOURITE",
+      "badge": "Cool & fruity",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-11",
+      "name": "Classic Lemonade",
+      "description": "Fresh lemon, mint, and just-right sweetness.",
+      "price": 129,
+      "category": "Drinks",
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd47?auto=format&fit=crop&w=900&q=85",
+      "tag": "FEEL-GOOD SIP",
+      "badge": "Freshly refreshing",
+      "veg": true,
+      "available": true
+    },
+    {
+      "id": "item-12",
+      "name": "Choco Lava Cake",
+      "description": "Warm chocolate cake with a gooey centre.",
+      "price": 189,
+      "category": "Desserts",
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85",
+      "tag": "SWEET FINISH",
+      "badge": "Save room for this",
+      "veg": true,
+      "available": true
+    }
+  ]
+}
+
+
