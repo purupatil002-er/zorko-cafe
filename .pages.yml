@@ -4,23 +4,26 @@ media:
 
 content:
   - name: menu
-    label: Cafe Zorko Menu
+    label: NightBite Menu
     type: file
     path: menu-data.json
     format: json
     fields:
       - name: settings
-        label: Cafe settings
+        label: NightBite settings
         type: object
         fields:
           - name: cafeName
-            label: Cafe name
+            label: Brand name
             type: string
           - name: tagline
             label: Tagline
             type: string
           - name: currency
             label: Currency symbol
+            type: string
+          - name: whatsappNumber
+            label: NightBite WhatsApp number (with country code, e.g. 919876543210)
             type: string
           - name: heroImage
             label: Hero image
@@ -60,7 +63,7 @@ content:
             label: Dish photo
             type: image
           - name: tag
-            label: Image tag (e.g. BESTSELLER)
+            label: Image tag (e.g. ALL-NIGHTER FUEL)
             type: string
           - name: badge
             label: Small note (e.g. Extra cheesy)
