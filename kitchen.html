@@ -5,11 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#10100f">
-  <title>Cafe Zorko — Kitchen</title>
+  <title>NightBite — Kitchen &amp; Dispatch</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
 
   <style>
     :root {
@@ -27,7 +30,7 @@
       background: radial-gradient(ellipse at 85% 0%, rgba(255,118,39,.09), transparent 26rem), var(--ink);
       font-family: "DM Sans", sans-serif; font-size: 14px;
     }
-    button { font: inherit; color: inherit; }
+    button, a { font: inherit; color: inherit; text-decoration: none; }
     h1, h2, h3 { font-family: "Outfit", sans-serif; }
 
     /* Gate */
@@ -40,19 +43,19 @@
     .gate-card input:focus { border-color: rgba(255,216,77,.6); }
     .gate-err { color: var(--red); font-size: 11.5px; margin: 0 0 10px; }
 
-    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 0 15px; border: 1px solid var(--border); border-radius: 999px; background: transparent; cursor: pointer; font-size: 12.5px; font-weight: 700; transition: all .15s ease; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 38px; padding: 0 14px; border: 1px solid var(--border); border-radius: 999px; background: transparent; cursor: pointer; font-size: 12px; font-weight: 700; transition: all .15s ease; }
     .btn:hover { border-color: rgba(255,216,77,.55); color: var(--yellow); }
     .btn-primary { border-color: transparent; background: linear-gradient(110deg, var(--yellow), var(--orange)); color: var(--ink); }
     .btn-primary:hover { color: var(--ink); filter: brightness(1.07); }
     .btn-block { width: 100%; }
     .btn-sm { min-height: 34px; padding: 0 12px; font-size: 11.5px; }
     .btn-green { border-color: rgba(134,216,154,.45); color: var(--green); }
-    .btn-green:hover { border-color: var(--green); color: var(--green); background: rgba(134,216,154,.08); }
+    .btn-green:hover { border-color: var(--green); color: var(--green); background: rgba(134,216,154,.1); }
     .btn-red { border-color: rgba(255,120,95,.4); color: var(--red); }
     .btn-red:hover { border-color: var(--red); color: var(--red); background: rgba(255,120,95,.08); }
 
     /* Shell */
-    .shell { max-width: 1080px; margin: 0 auto; padding: 0 18px 60px; }
+    .shell { max-width: 1120px; margin: 0 auto; padding: 0 18px 60px; }
     .topbar { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 0; border-bottom: 1px solid var(--border); background: rgba(16,16,15,.94); backdrop-filter: blur(14px); }
     .brand { display: flex; align-items: center; gap: 10px; font-family: "Outfit", sans-serif; font-weight: 800; font-size: 15px; }
     .brand em { color: var(--yellow); font-style: normal; }
@@ -69,19 +72,28 @@
     .tabs button.is-active { border-color: var(--yellow); background: var(--yellow); color: var(--ink); }
     .tabs button.is-active b { background: rgba(0,0,0,.16); }
 
-    .board { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+    .board { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px; }
 
     .order {
       display: flex; flex-direction: column; padding: 16px;
       border: 1px solid var(--border); border-radius: 18px; background: var(--panel);
     }
-    .order[data-status="new"] { border-color: rgba(159,214,255,.45); animation: pop 400ms ease; }
-    .order[data-status="ready"] { border-color: rgba(134,216,154,.45); }
+    .order[data-status="confirmed"] { border-color: rgba(159,214,255,.45); animation: pop 400ms ease; }
+    .order[data-status="out_for_delivery"] { border-color: rgba(134,216,154,.45); }
     @keyframes pop { from { transform: scale(.96); opacity: 0; } }
     .order-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; padding-bottom: 11px; border-bottom: 1px solid var(--border); }
     .order-id { display: block; color: var(--yellow); font-family: "Outfit", sans-serif; font-size: 19px; letter-spacing: .03em; }
     .order-time { color: var(--muted); font-size: 11px; }
-    .table-chip { padding: 5px 11px; border-radius: 999px; background: var(--panel-2); color: var(--cream); font-size: 11.5px; font-weight: 700; white-space: nowrap; }
+
+    .student-box {
+      display: grid; gap: 5px; margin-top: 11px; padding: 10px 12px;
+      border-radius: 12px; background: var(--panel-2); font-size: 12px;
+    }
+    .student-box strong { color: var(--cream); }
+    .student-box span { color: var(--muted); }
+    .student-contacts { display: flex; gap: 7px; margin-top: 6px; }
+    .student-contacts a { flex: 1; }
+
     .order-items { margin: 12px 0; padding: 0; list-style: none; }
     .order-items li { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; font-size: 13px; }
     .order-items li span { color: var(--cream); }
@@ -101,7 +113,6 @@
 
     @media (max-width: 640px) {
       .board { grid-template-columns: 1fr; }
-      .topbar .btn span.hide-sm { display: none; }
     }
   </style>
 </head>
@@ -110,12 +121,12 @@
   <!-- Passcode gate -->
   <div class="gate" id="gate">
     <form class="gate-card" id="gateForm">
-      <span class="gate-mark" aria-hidden="true">Z</span>
-      <h1>Kitchen access</h1>
-      <p>Enter the kitchen passcode to see live orders.</p>
+      <span class="gate-mark" aria-hidden="true">N</span>
+      <h1>NightBite Kitchen &amp; Dispatch</h1>
+      <p>Enter the kitchen passcode to manage live hostel orders.</p>
       <input type="password" id="gateInput" placeholder="Passcode" autocomplete="current-password" required>
       <p class="gate-err" id="gateError" hidden>Wrong passcode. Try again.</p>
-      <button class="btn btn-primary btn-block" type="submit">Open kitchen screen</button>
+      <button class="btn btn-primary btn-block" type="submit">Open dispatch board</button>
     </form>
   </div>
 
@@ -124,8 +135,8 @@
     <div class="shell">
       <header class="topbar">
         <div class="brand">
-          <span class="brand-mark" aria-hidden="true">Z</span>
-          <span>Cafe Zorko <em>Kitchen</em></span>
+          <span class="brand-mark" aria-hidden="true">N</span>
+          <span>NightBite <em>Kitchen &amp; Dispatch</em></span>
         </div>
 
         <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
@@ -137,14 +148,14 @@
       </header>
 
       <div class="warning" id="setupWarning" hidden>
-        Firebase isn't connected yet. Add your keys to <code>firebase-config.js</code> so orders reach this screen.
+        Firebase isn't connected yet. Add your keys to <code>firebase-config.js</code> so student orders reach this screen.
       </div>
 
       <nav class="tabs" id="tabs" aria-label="Order status">
-        <button type="button" data-tab="new" class="is-active">New <b id="cNew">0</b></button>
+        <button type="button" data-tab="confirmed" class="is-active">Confirmed <b id="cConfirmed">0</b></button>
         <button type="button" data-tab="preparing">Preparing <b id="cPrep">0</b></button>
-        <button type="button" data-tab="ready">Ready <b id="cReady">0</b></button>
-        <button type="button" data-tab="completed">Completed <b id="cDone">0</b></button>
+        <button type="button" data-tab="out_for_delivery">Out for Delivery <b id="cOut">0</b></button>
+        <button type="button" data-tab="delivered">Delivered <b id="cDone">0</b></button>
       </nav>
 
       <section class="board" id="board"></section>
@@ -156,18 +167,83 @@
     import { getDatabase, ref, onValue, update } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-database.js";
     import { firebaseConfig, CAFE_ID } from "./firebase-config.js";
 
-    const PASSCODE = "chef2024";          // ← change this
-    const AUTH_KEY = "zorkoKitchenAuth";  // session unlock
+    const PASSCODE = "chef2024";          // ← change this passcode if you like
+    const AUTH_KEY = "nightbiteKitchenAuth";
 
     const $ = (id) => document.getElementById(id);
 
     let db = null;
     let fbReady = false;
     let orders = {};
-    let activeTab = "new";
+    let activeTab = "confirmed";
     let initialised = false;
     let soundOn = false;
     let audioCtx = null;
+
+    function esc(value) {
+      return String(value ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+    }
+
+    function normalizeStatus(status) {
+      if (!status || status === "new") return "confirmed";
+      if (status === "ready") return "out_for_delivery";
+      if (status === "completed") return "delivered";
+      return status;
+    }
+
+    function statusLabel(status) {
+      const s = normalizeStatus(status);
+      return {
+        confirmed: "Order Confirmed ✅",
+        preparing: "Preparing in Kitchen 🍳",
+        out_for_delivery: "Out for Delivery 🛵",
+        delivered: "Delivered 🎉",
+        cancelled: "Cancelled ❌"
+      }[s] || "Order Confirmed ✅";
+    }
+
+    function cleanPhone(raw) {
+      const digits = String(raw || "").replace(/\D/g, "");
+      if (digits.length === 10) return "91" + digits;
+      return digits;
+    }
+
+    function buildCustomerTrackUrl(orderId) {
+      const url = new URL("index.html", window.location.href);
+      url.search = "";
+      url.hash = "";
+      url.searchParams.set("order", orderId);
+      return url.href;
+    }
+
+    function buildStudentWhatsAppMessage(order) {
+      const symbol = order.currency || "₹";
+      const trackUrl = buildCustomerTrackUrl(order.orderId);
+      const itemsText = (order.items || [])
+        .map((item) => `• ${item.qty}x ${item.name} — ${symbol}${item.price * item.qty}`)
+        .join("\n");
+
+      return [
+        `🌙 *NIGHTBITE — ORDER UPDATE & ONLINE BILL*`,
+        `━━━━━━━━━━━━━━━━━━`,
+        `*Order ID:* ${order.orderId}`,
+        `*Current Status:* ${statusLabel(order.status)}`,
+        `*Student:* ${order.customerName || "Student"}`,
+        `*Drop Point:* ${order.address || order.table || "Hostel"}`,
+        `━━━━━━━━━━━━━━━━━━`,
+        `*Items:*`,
+        itemsText,
+        `━━━━━━━━━━━━━━━━━━`,
+        `*TOTAL BILL:* ${symbol}${order.total}`,
+        `━━━━━━━━━━━━━━━━━━`,
+        `📍 *Track your order live here:*`,
+        trackUrl
+      ].join("\n");
+    }
 
     /* ---------- Auth gate ---------- */
 
@@ -247,11 +323,11 @@
     let titleTimer = null;
     function flashTitle() {
       if (!document.hidden) return;
-      const original = "Cafe Zorko — Kitchen";
+      const original = "NightBite — Kitchen & Dispatch";
       let flip = false;
       clearInterval(titleTimer);
       titleTimer = setInterval(() => {
-        document.title = flip ? original : "🔔 NEW ORDER";
+        document.title = flip ? original : "🔔 NEW HOSTEL ORDER";
         flip = !flip;
       }, 900);
 
@@ -264,7 +340,8 @@
     /* ---------- Data ---------- */
 
     const configured =
-      firebaseConfig && firebaseConfig.databaseURL &&
+      firebaseConfig &&
+      firebaseConfig.databaseURL &&
       !firebaseConfig.databaseURL.includes("PASTE") &&
       !firebaseConfig.apiKey.includes("PASTE");
 
@@ -287,9 +364,13 @@
 
       onValue(ref(db, `orders/${CAFE_ID}`), (snap) => {
         const next = snap.val() || {};
-        const beforeNew = Object.values(orders).filter((o) => o.status === "new").map((o) => o.orderId);
-        const afterNew = Object.values(next).filter((o) => o.status === "new").map((o) => o.orderId);
-        const fresh = afterNew.filter((id) => !beforeNew.includes(id));
+        const beforeConfirmed = Object.values(orders)
+          .filter((o) => normalizeStatus(o.status) === "confirmed")
+          .map((o) => o.orderId);
+        const afterConfirmed = Object.values(next)
+          .filter((o) => normalizeStatus(o.status) === "confirmed")
+          .map((o) => o.orderId);
+        const fresh = afterConfirmed.filter((id) => !beforeConfirmed.includes(id));
 
         orders = next;
 
@@ -298,8 +379,9 @@
           flashTitle();
           if ("Notification" in window && Notification.permission === "granted") {
             try {
-              new Notification("New Cafe Zorko order", {
-                body: `Order ${fresh[0]}${orders[fresh[0]]?.table ? " · Table " + orders[fresh[0]].table : ""}`
+              const first = orders[fresh[0]] || {};
+              new Notification("New NightBite Hostel Order", {
+                body: `${fresh[0]} · ${first.customerName || "Student"} · ${first.address || ""}`
               });
             } catch (error) { /* ignore */ }
           }
@@ -311,8 +393,6 @@
     }
 
     /* ---------- Rendering ---------- */
-
-    const STATUS_ORDER = { new: 0, preparing: 1, ready: 2, completed: 3, cancelled: 3 };
 
     function timeAgo(ts) {
       const seconds = Math.max(0, Math.floor((Date.now() - ts) / 1000));
@@ -328,18 +408,20 @@
     }
 
     function statusButtons(order) {
-      const id = order.orderId;
-      switch (order.status) {
-        case "new":
+      const id = esc(order.orderId);
+      const s = normalizeStatus(order.status);
+
+      switch (s) {
+        case "confirmed":
           return `
-            <button class="btn btn-primary" type="button" data-act="preparing" data-id="${id}">Start preparing</button>
+            <button class="btn btn-primary" type="button" data-act="preparing" data-id="${id}">🍳 Start Preparing</button>
             <button class="btn btn-red" type="button" data-act="cancelled" data-id="${id}">Cancel</button>`;
         case "preparing":
           return `
-            <button class="btn btn-green" type="button" data-act="ready" data-id="${id}">Mark ready</button>`;
-        case "ready":
+            <button class="btn btn-green" type="button" data-act="out_for_delivery" data-id="${id}">🛵 Out for Delivery</button>`;
+        case "out_for_delivery":
           return `
-            <button class="btn btn-primary" type="button" data-act="completed" data-id="${id}">Complete</button>`;
+            <button class="btn btn-primary" type="button" data-act="delivered" data-id="${id}">✅ Complete Delivery</button>`;
         default:
           return "";
       }
@@ -348,58 +430,75 @@
     function render() {
       const list = Object.values(orders);
 
-      $("cNew").textContent = list.filter((o) => o.status === "new").length;
-      $("cPrep").textContent = list.filter((o) => o.status === "preparing").length;
-      $("cReady").textContent = list.filter((o) => o.status === "ready").length;
-      $("cDone").textContent = list.filter((o) => o.status === "completed").length;
+      $("cConfirmed").textContent = list.filter((o) => normalizeStatus(o.status) === "confirmed").length;
+      $("cPrep").textContent = list.filter((o) => normalizeStatus(o.status) === "preparing").length;
+      $("cOut").textContent = list.filter((o) => normalizeStatus(o.status) === "out_for_delivery").length;
+      $("cDone").textContent = list.filter((o) => normalizeStatus(o.status) === "delivered").length;
 
       const shown = list
-        .filter((o) => (activeTab === "completed" ? o.status === "completed" : o.status === activeTab))
-        .sort((a, b) => {
-          if (activeTab === "completed") return b.createdAt - a.createdAt;
-          return a.createdAt - b.createdAt;
-        });
+        .filter((o) => normalizeStatus(o.status) === activeTab)
+        .sort((a, b) => (activeTab === "delivered" ? b.createdAt - a.createdAt : a.createdAt - b.createdAt));
 
       if (!shown.length) {
         const messages = {
-          new: ["No new orders", "New orders appear here automatically, with a sound."],
-          preparing: ["Nothing cooking", "Tap “Start preparing” on a new order."],
-          ready: ["Nothing waiting", "Orders marked ready show up here for pickup."],
-          completed: ["No completed orders yet", "Finished orders are archived here."]
+          confirmed: ["No new hostel orders", "New student orders pop up here automatically with a sound alert."],
+          preparing: ["Nothing in the kitchen", "Tap “Start Preparing” on a confirmed order."],
+          out_for_delivery: ["No riders out right now", "Tap “Out for Delivery” when the order leaves for the hostel."],
+          delivered: ["No delivered orders yet", "Completed hostel deliveries are saved here."]
         }[activeTab];
 
         $("board").innerHTML = `<div class="empty-board"><strong>${messages[0]}</strong>${messages[1]}</div>`;
         return;
       }
 
-      $("board").innerHTML = shown.map((order) => `
-        <article class="order" data-status="${order.status}">
-          <div class="order-top">
-            <div>
-              <strong class="order-id">${order.orderId}</strong>
-              <span class="order-time" data-ts="${order.createdAt}">${timeAgo(order.createdAt)}</span>
+      $("board").innerHTML = shown.map((order) => {
+        const s = normalizeStatus(order.status);
+        const waPhone = cleanPhone(order.phone || "");
+        const waText = encodeURIComponent(buildStudentWhatsAppMessage(order));
+        const waHref = waPhone
+          ? `https://wa.me/${waPhone}?text=${waText}`
+          : `https://wa.me/?text=${waText}`;
+
+        return `
+          <article class="order" data-status="${esc(s)}">
+            <div class="order-top">
+              <div>
+                <strong class="order-id">${esc(order.orderId)}</strong>
+                <span class="order-time" data-ts="${order.createdAt}">${timeAgo(order.createdAt)}</span>
+              </div>
+              <span class="live" style="animation:none;">${esc(statusLabel(s))}</span>
             </div>
-            ${order.table ? `<span class="table-chip">Table ${order.table}</span>` : ""}
-          </div>
 
-          <ul class="order-items">
-            ${(order.items || []).map((item) => `
-              <li>
-                <span><i>${item.qty}×</i>${item.name}</span>
-                <b>${money(item.price * item.qty, order.currency)}</b>
-              </li>`).join("")}
-          </ul>
+            <div class="student-box">
+              <div><span>Student:</span> <strong>${esc(order.customerName || "Hostel Student")}</strong></div>
+              <div><span>Phone:</span> <strong>${esc(order.phone || "—")}</strong></div>
+              <div><span>Hostel Drop:</span> <strong>${esc(order.address || order.table || "—")}</strong></div>
+              <div class="student-contacts">
+                ${order.phone ? `<a class="btn btn-sm" href="tel:${esc(order.phone)}">📞 Call Student</a>` : ""}
+                <a class="btn btn-sm btn-green" href="${waHref}" target="_blank" rel="noopener noreferrer">
+                  💬 WhatsApp Bill &amp; Track
+                </a>
+              </div>
+            </div>
 
-          ${order.note ? `<p class="order-note">📝 ${order.note}</p>` : ""}
+            <ul class="order-items">
+              ${(order.items || []).map((item) => `
+                <li>
+                  <span><i>${item.qty}×</i>${esc(item.name)}</span>
+                  <b>${money(item.price * item.qty, order.currency)}</b>
+                </li>`).join("")}
+            </ul>
 
-          <div class="order-total">
-            <span>Total</span>
-            <strong>${money(order.total, order.currency)}</strong>
-          </div>
+            ${order.note ? `<p class="order-note">📝 ${esc(order.note)}</p>` : ""}
 
-          <div class="order-actions">${statusButtons(order)}</div>
-        </article>
-      `).join("");
+            <div class="order-total">
+              <span>Total Bill</span>
+              <strong>${money(order.total, order.currency)}</strong>
+            </div>
+
+            <div class="order-actions">${statusButtons(order)}</div>
+          </article>`;
+      }).join("");
     }
 
     $("tabs").addEventListener("click", (event) => {
@@ -428,14 +527,11 @@
       }
     });
 
-    /* Keep the "x min ago" labels fresh */
     setInterval(() => {
       document.querySelectorAll("[data-ts]").forEach((node) => {
         node.textContent = timeAgo(Number(node.dataset.ts));
       });
     }, 30000);
-
-    /* ---------- Boot ---------- */
 
     if (sessionStorage.getItem(AUTH_KEY) === "1") unlock();
   </script>
