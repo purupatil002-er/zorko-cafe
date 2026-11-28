@@ -1,0 +1,73 @@
+media:
+  input: images
+  output: images
+
+content:
+  - name: menu
+    label: Cafe Zorko Menu
+    type: file
+    path: menu-data.json
+    format: json
+    fields:
+      - name: settings
+        label: Cafe settings
+        type: object
+        fields:
+          - name: cafeName
+            label: Cafe name
+            type: string
+          - name: tagline
+            label: Tagline
+            type: string
+          - name: currency
+            label: Currency symbol
+            type: string
+          - name: heroImage
+            label: Hero image
+            type: image
+          - name: menuNote
+            label: Menu footer note
+            type: text
+
+      - name: categories
+        label: Categories (filter buttons)
+        type: string
+        list: true
+
+      - name: items
+        label: Menu items
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: ID (any unique text, e.g. item-13)
+            type: string
+          - name: name
+            label: Dish name
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: price
+            label: Price
+            type: number
+          - name: category
+            label: Category
+            type: select
+            options:
+              values: [Bites, Burgers, Pizza, Drinks, Desserts]
+          - name: image
+            label: Dish photo
+            type: image
+          - name: tag
+            label: Image tag (e.g. BESTSELLER)
+            type: string
+          - name: badge
+            label: Small note (e.g. Extra cheesy)
+            type: string
+          - name: veg
+            label: Veg item
+            type: boolean
+          - name: available
+            label: Available (turn off for sold out)
+            type: boolean
