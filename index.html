@@ -4,33 +4,44 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#10100f">
-  <meta name="description" content="Explore the Cafe Zorko digital menu — fresh bites, bold flavours, and good vibes.">
-  <title>Cafe Zorko | Fresh Bites, Bold Vibes</title>
+  <meta
+    name="description"
+    content="NightBite — Late-night food delivery for hostel students. Curfew locked? Order hot food to your hostel gate & track live."
+  >
+  <title>NightBite | Late-Night Hostel Food Delivery</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="#home" aria-label="Cafe Zorko home">
-        <span class="brand-mark" aria-hidden="true">Z</span>
+      <a class="brand" href="#home" aria-label="NightBite home">
+        <span class="brand-mark" aria-hidden="true">N</span>
         <span class="brand-text">
-          <strong>CAFE <span>ZORKO</span></strong>
-          <small>FRESH BITES. BOLD VIBES.</small>
+          <strong>NIGHT<span>BITE</span></strong>
+          <small>LATE NIGHT HOSTEL DELIVERY</small>
         </span>
       </a>
 
       <nav class="main-nav" aria-label="Main navigation">
         <a href="#menu">Menu</a>
-        <a href="#about">About</a>
+        <a href="#about">How it works</a>
       </nav>
 
       <div class="header-right">
+        <button class="track-nav-btn" id="trackOpenBtn" type="button">
+          <span aria-hidden="true">📍</span>
+          <span>Track order</span>
+        </button>
+
         <button class="cart-btn" id="cartBtn" type="button" aria-label="Open your order">
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <path d="M4 5h2l2.3 10.4a2 2 0 0 0 2 1.6h7.4a2 2 0 0 0 2-1.6L21 8H7"></path>
@@ -40,8 +51,6 @@
           <span class="cart-btn__label">Order</span>
           <b class="cart-count" id="cartCount" hidden>0</b>
         </button>
-
-        <a class="header-cta" href="#menu">View menu <span aria-hidden="true">↘</span></a>
       </div>
     </div>
   </header>
@@ -49,52 +58,85 @@
   <main>
     <section class="hero shell" id="home">
       <div class="hero-copy">
-        <p class="eyebrow">Good mood, served daily</p>
-        <h1>Come hungry.<br><span>Leave happy.</span></h1>
+        <p class="eyebrow">Hostel gate locked? We got you.</p>
+
+        <h1>
+          2 AM cravings.<br>
+          <span>Delivered to your hostel.</span>
+        </h1>
+
         <p class="hero-description">
-          Comfort-food favourites, little pick-me-ups, and bold flavours
-          worth coming back for. Welcome to Cafe Zorko.
+          Pulling an all-nighter for exams, coding till sunrise, or starving
+          after hostel curfew? Don’t sleep hungry — NightBite brings hot,
+          cheesy comfort food straight to your hostel block or gate.
         </p>
+
         <div class="hero-actions">
-          <a class="button-primary" href="#menu">Explore the menu <span aria-hidden="true">↘</span></a>
-          <div class="service-note">
-            <span class="service-dot" aria-hidden="true"></span>
-            <span>Dine-in <i>•</i> takeaway <i>•</i> good vibes</span>
-          </div>
+          <a class="button-primary" href="#menu">
+            Order late-night food <span aria-hidden="true">↘</span>
+          </a>
+
+          <button class="button-ghost" id="heroTrackBtn" type="button">
+            Track existing order <span aria-hidden="true">→</span>
+          </button>
         </div>
-        <p class="hero-footnote"><span aria-hidden="true">✦</span> Big flavour, no boring bites.</p>
+
+        <div class="service-note" style="margin-top: 22px;">
+          <span class="service-dot" aria-hidden="true"></span>
+          <span>Hostel drop <i>•</i> WhatsApp bill <i>•</i> Live order tracking</span>
+        </div>
       </div>
 
       <div class="hero-visual">
         <div class="hero-orbit" aria-hidden="true"></div>
+
         <div class="hero-photo-wrap">
-          <img class="hero-photo"
+          <img
+            class="hero-photo"
             src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
-            alt="A Cafe Zorko-style burger with fresh toppings">
+            alt="NightBite loaded burger for late-night cravings"
+          >
         </div>
+
         <div class="hero-sticker" aria-hidden="true">
-          <span>GOOD</span><strong>FOOD</strong><span>GOOD MOOD</span>
+          <span>LATE</span>
+          <strong>NIGHT</strong>
+          <span>SAVIOUR</span>
         </div>
+
         <div class="hero-label" aria-hidden="true">
-          <span>THE</span><strong>ZORKO</strong><span>FAVOURITE</span>
+          <span>HOSTEL</span>
+          <strong>NIGHTBITE</strong>
+          <span>DELIVERY</span>
         </div>
       </div>
     </section>
 
-    <section class="benefit-strip" aria-label="Cafe highlights">
+    <section class="benefit-strip" aria-label="NightBite highlights">
       <div class="shell benefit-grid">
-        <div class="benefit-item"><span class="benefit-symbol" aria-hidden="true">✦</span><span>Big, bold flavours</span></div>
-        <div class="benefit-item"><span class="benefit-symbol" aria-hidden="true">✳</span><span>Made for good company</span></div>
-        <div class="benefit-item"><span class="benefit-symbol" aria-hidden="true">↗</span><span>Something for every craving</span></div>
+        <div class="benefit-item">
+          <span class="benefit-symbol" aria-hidden="true">✦</span>
+          <span>Made for late-night study sessions</span>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-symbol" aria-hidden="true">✳</span>
+          <span>Delivered to your hostel gate or block</span>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-symbol" aria-hidden="true">↗</span>
+          <span>Instant WhatsApp bill &amp; live tracking</span>
+        </div>
       </div>
     </section>
 
     <section class="menu-section shell" id="menu">
       <div class="section-heading">
         <div>
-          <p class="eyebrow">The Cafe Zorko menu</p>
-          <h2>Good things <span>are cooking.</span></h2>
-          <p class="section-intro">Take a look around and find your next favourite.</p>
+          <p class="eyebrow">The NightBite menu</p>
+          <h2>Fuel for <span>night owls.</span></h2>
+          <p class="section-intro">
+            Add your cravings, enter your hostel details, and track your food live.
+          </p>
         </div>
 
         <label class="search-box">
@@ -103,7 +145,7 @@
             <circle cx="10.8" cy="10.8" r="6.3"></circle>
             <path d="m15.5 15.5 4.2 4.2"></path>
           </svg>
-          <input id="menuSearch" type="search" placeholder="Search the menu" autocomplete="off">
+          <input id="menuSearch" type="search" placeholder="Search burgers, fries, coffee…" autocomplete="off">
         </label>
       </div>
 
@@ -121,29 +163,38 @@
       </p>
 
       <p class="menu-note" id="menuNote">
-        Prices shown in ₹. Please ask our team about ingredients and allergens.
+        Late-night delivery straight to your hostel gate or block. Prices shown in ₹.
       </p>
     </section>
 
     <section class="about-section shell" id="about">
       <div class="about-copy">
-        <p class="eyebrow">The Cafe Zorko feeling</p>
-        <h2>Good food.<br><span>Better company.</span></h2>
+        <p class="eyebrow">Built for hostel life</p>
+        <h2>Curfew rules?<br><span>Zero problem.</span></h2>
         <p>
-          Whether it’s a quick coffee, a bite with friends, or something
-          sweet to end the day, there’s always room for one more good moment.
+          We know the struggle — it’s 1:30 AM, assignments are due, the mess food
+          was terrible, and hostel gates are locked. Place your order in seconds,
+          get your online bill on WhatsApp, and watch your order move from
+          <strong>Confirmed → Preparing → Out for Delivery → Delivered</strong>.
         </p>
-        <a class="text-link" href="#menu">Find your next favourite <span aria-hidden="true">→</span></a>
+        <a class="text-link" href="#menu">
+          Grab your midnight snack <span aria-hidden="true">→</span>
+        </a>
       </div>
 
       <div class="about-card">
-        <span class="about-card__icon" aria-hidden="true">✦</span>
-        <p class="eyebrow">Your kind of place</p>
-        <h3>Stay for one bite.<br>Stay for the whole vibe.</h3>
-        <p>Fresh favourites, a welcoming table, and good things to share. That’s the Cafe Zorko way.</p>
+        <span class="about-card__icon" aria-hidden="true">🌙</span>
+        <p class="eyebrow">How NightBite works</p>
+        <h3>Scan. Order.<br>Track on WhatsApp.</h3>
+        <p>
+          Enter your hostel block &amp; phone number at checkout. We’ll send your
+          digital bill and live tracking link straight to WhatsApp and call you
+          when our rider reaches your drop point.
+        </p>
         <div class="about-pills">
-          <span>Made with care</span>
-          <span>Served with a smile</span>
+          <span>No leaving hostel</span>
+          <span>Live 4-step tracker</span>
+          <span>WhatsApp digital bill</span>
         </div>
       </div>
     </section>
@@ -151,16 +202,16 @@
 
   <footer class="site-footer">
     <div class="shell footer-main">
-      <a class="brand" href="#home" aria-label="Cafe Zorko back to top">
-        <span class="brand-mark" aria-hidden="true">Z</span>
+      <a class="brand" href="#home" aria-label="NightBite back to top">
+        <span class="brand-mark" aria-hidden="true">N</span>
         <span class="brand-text">
-          <strong>CAFE <span>ZORKO</span></strong>
-          <small>FRESH BITES. BOLD VIBES.</small>
+          <strong>NIGHT<span>BITE</span></strong>
+          <small>LATE NIGHT HOSTEL DELIVERY</small>
         </span>
       </a>
 
       <div class="footer-qr">
-        <p>Cafe owner? Print your table + kitchen codes.</p>
+        <p>NightBite team? Print hostel poster &amp; kitchen QR codes.</p>
         <button class="qr-button" id="qrOpen" type="button">
           <span aria-hidden="true">▦</span> Generate QR codes
         </button>
@@ -168,7 +219,7 @@
     </div>
 
     <div class="shell footer-bottom">
-      <span>© <span id="year">2025</span> Cafe Zorko</span>
+      <span>© <span id="year">2025</span> NightBite — Fueling late-night students</span>
       <a href="#home">Back to top ↑</a>
     </div>
   </footer>
@@ -179,47 +230,72 @@
       <strong id="cartBarTotal">₹0</strong>
       <span id="cartBarCount">0 items</span>
     </div>
-    <button class="cart-bar__btn" id="cartBarBtn" type="button">View order</button>
+    <button class="cart-bar__btn" id="cartBarBtn" type="button">Checkout &amp; Deliver →</button>
   </div>
 
-  <!-- Cart drawer -->
+  <!-- Cart & Live Tracking Drawer -->
   <div class="cart-backdrop" id="cartBackdrop"></div>
 
-  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Your order">
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Your NightBite order">
     <div class="cart-head">
       <div>
-        <h2 id="cartTitle">Your order</h2>
-        <p id="cartSubtitle">Freshly made, just for you.</p>
+        <h2 id="cartTitle">Your late-night order</h2>
+        <p id="cartSubtitle">Hot food delivered to your hostel.</p>
       </div>
       <button class="cart-close" id="cartClose" type="button" aria-label="Close order panel">×</button>
     </div>
 
     <div class="cart-body" id="cartBody"></div>
-
     <div class="cart-foot" id="cartFoot"></div>
   </aside>
 
-  <!-- QR dialog -->
+  <!-- Track Order Lookup Dialog -->
+  <dialog class="qr-dialog" id="trackDialog" aria-labelledby="trackDialogTitle">
+    <div class="qr-dialog__content">
+      <button class="qr-close" id="trackDialogClose" type="button" aria-label="Close">×</button>
+      <p class="eyebrow">Live Order Tracker</p>
+      <h2 id="trackDialogTitle">Track your NightBite</h2>
+      <p class="qr-description">
+        Enter the Order ID from your screen or WhatsApp bill (for example <code>NB-0001</code>).
+      </p>
+
+      <form id="trackLookupForm" class="track-lookup-form">
+        <input
+          id="trackIdInput"
+          type="text"
+          placeholder="e.g. NB-0001"
+          maxlength="16"
+          required
+        >
+        <p class="track-err" id="trackError" hidden>Order not found. Check your Order ID and try again.</p>
+        <button class="place-btn" type="submit">Track live status →</button>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- QR Generator Dialog -->
   <dialog class="qr-dialog" id="qrDialog" aria-labelledby="qrTitle">
     <div class="qr-dialog__content">
       <button class="qr-close" id="qrClose" type="button" aria-label="Close QR window">×</button>
 
-      <p class="eyebrow">Cafe Zorko QR codes</p>
-      <h2 id="qrTitle">Print &amp; place.</h2>
-      <p class="qr-description">Table QR for customers. Kitchen QR for the chef's device.</p>
+      <p class="eyebrow">NightBite QR codes</p>
+      <h2 id="qrTitle">Print &amp; share.</h2>
+      <p class="qr-description">
+        Hostel QR for notice boards, canteens, and WhatsApp groups. Kitchen QR for the chef &amp; delivery team.
+      </p>
 
       <div class="qr-tabs" role="tablist">
-        <button type="button" data-qr="table" class="is-active" role="tab">Table QR</button>
-        <button type="button" data-qr="kitchen" role="tab">Kitchen QR</button>
+        <button type="button" data-qr="hostel" class="is-active" role="tab">Hostel Menu QR</button>
+        <button type="button" data-qr="kitchen" role="tab">Kitchen / Dispatch QR</button>
       </div>
 
-      <div class="qr-table-field" id="qrTableField">
-        <label for="qrTableInput">Table number</label>
-        <input id="qrTableInput" type="number" min="1" max="99" value="1">
+      <div class="qr-table-field" id="qrHostelField">
+        <label for="qrHostelInput">Default hostel / block name (optional)</label>
+        <input id="qrHostelInput" type="text" maxlength="40" placeholder="e.g. Boys Hostel B">
       </div>
 
       <div class="qr-frame">
-        <img id="qrImage" src="" alt="QR code for Cafe Zorko">
+        <img id="qrImage" src="" alt="QR code for NightBite">
       </div>
 
       <code class="qr-target" id="qrTarget"></code>
@@ -229,8 +305,7 @@
       </a>
 
       <p class="qr-note">
-        Table QR opens the menu with the table number attached. Kitchen QR opens the
-        live orders screen — scan it once on the kitchen phone or tablet.
+        Students scan the Hostel QR to order from their rooms. Your chef scans the Kitchen QR to receive orders and send WhatsApp bills.
       </p>
     </div>
   </dialog>
@@ -239,10 +314,13 @@
 
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
-    import { getDatabase, ref, set, onValue, runTransaction } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-database.js";
+    import { getDatabase, ref, set, get, onValue, runTransaction } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-database.js";
     import { firebaseConfig, CAFE_ID } from "./firebase-config.js";
 
-    const CART_KEY = "zorkoCart";
+    const CART_KEY = "nightbiteCart";
+    const CUSTOMER_KEY = "nightbiteCustomer";
+    const LAST_ORDER_KEY = "nightbiteLastOrderId";
+
     const $ = (id) => document.getElementById(id);
 
     const grid = $("menuGrid");
@@ -264,12 +342,15 @@
     let placing = false;
     let stopTracking = null;
 
-    const tableParam = (new URLSearchParams(location.search).get("table") || "").trim();
+    const params = new URLSearchParams(location.search);
+    const hostelParam = (params.get("hostel") || params.get("table") || "").trim();
+    const orderParam = (params.get("order") || "").trim().toUpperCase();
 
     /* ---------- Firebase ---------- */
 
     const configured =
-      firebaseConfig && firebaseConfig.databaseURL &&
+      firebaseConfig &&
+      firebaseConfig.databaseURL &&
       !firebaseConfig.databaseURL.includes("PASTE") &&
       !firebaseConfig.apiKey.includes("PASTE");
 
@@ -301,7 +382,13 @@
       toastEl.textContent = message;
       toastEl.classList.add("show");
       clearTimeout(toast._t);
-      toast._t = setTimeout(() => toastEl.classList.remove("show"), 2400);
+      toast._t = setTimeout(() => toastEl.classList.remove("show"), 2600);
+    }
+
+    function cleanPhone(raw) {
+      const digits = String(raw || "").replace(/\D/g, "");
+      if (digits.length === 10) return "91" + digits;
+      return digits;
     }
 
     function getItem(id) {
@@ -316,15 +403,68 @@
     function cartTotals() {
       let count = 0;
       let total = 0;
-
       cart.forEach((line) => {
         const item = getItem(line.id);
         if (!item) return;
         count += line.qty;
         total += Number(item.price) * line.qty;
       });
-
       return { count, total };
+    }
+
+    function normalizeStatus(status) {
+      if (!status || status === "new") return "confirmed";
+      if (status === "ready") return "out_for_delivery";
+      if (status === "completed") return "delivered";
+      return status;
+    }
+
+    const STATUS_STEPS = [
+      { key: "confirmed", label: "Order Confirmed", sub: "Received by NightBite kitchen" },
+      { key: "preparing", label: "Preparing", sub: "Your hot food is being cooked" },
+      { key: "out_for_delivery", label: "Out for Delivery", sub: "Rider is heading to your hostel" },
+      { key: "delivered", label: "Complete Delivery", sub: "Delivered — enjoy your study fuel!" }
+    ];
+
+    function statusTitle(status) {
+      const s = normalizeStatus(status);
+      if (s === "cancelled") return "Order Cancelled";
+      const found = STATUS_STEPS.find((step) => step.key === s);
+      return found ? found.label : "Order Confirmed";
+    }
+
+    function buildTrackingUrl(orderId) {
+      const url = new URL(window.location.href);
+      url.search = "";
+      url.hash = "";
+      url.searchParams.set("order", orderId);
+      return url.href;
+    }
+
+    function buildWhatsAppBill(order) {
+      const symbol = order.currency || (menuData && menuData.settings && menuData.settings.currency) || "₹";
+      const trackingUrl = buildTrackingUrl(order.orderId);
+      const lines = (order.items || [])
+        .map((item) => `• ${item.qty}x ${item.name} — ${symbol}${item.price * item.qty}`)
+        .join("\n");
+
+      return [
+        `🌙 *NIGHTBITE — ONLINE BILL*`,
+        `━━━━━━━━━━━━━━━━━━`,
+        `*Order ID:* ${order.orderId}`,
+        `*Status:* ${statusTitle(order.status)}`,
+        `*Student:* ${order.customerName || "Student"} (${order.phone || "—"})`,
+        `*Delivery Address:* ${order.address || order.table || "Hostel"}`,
+        order.note ? `*Note:* ${order.note}` : null,
+        `━━━━━━━━━━━━━━━━━━`,
+        `*Order Items:*`,
+        lines,
+        `━━━━━━━━━━━━━━━━━━`,
+        `*TOTAL BILL:* ${symbol}${order.total}`,
+        `━━━━━━━━━━━━━━━━━━`,
+        `📍 *Track live order status:*`,
+        trackingUrl
+      ].filter(Boolean).join("\n");
     }
 
     /* ---------- Cart storage ---------- */
@@ -333,7 +473,8 @@
       try {
         const saved = JSON.parse(localStorage.getItem(CART_KEY) || "[]");
         cart = Array.isArray(saved)
-          ? saved.filter((line) => line && line.id && Number(line.qty) > 0)
+          ? saved
+              .filter((line) => line && line.id && Number(line.qty) > 0)
               .map((line) => ({ id: String(line.id), qty: Math.min(99, Number(line.qty)) }))
           : [];
       } catch (error) {
@@ -344,9 +485,21 @@
     function saveCart() {
       try {
         localStorage.setItem(CART_KEY, JSON.stringify(cart));
+      } catch (error) { /* ignore */ }
+    }
+
+    function loadSavedCustomer() {
+      try {
+        return JSON.parse(localStorage.getItem(CUSTOMER_KEY) || "{}");
       } catch (error) {
-        /* ignore */
+        return {};
       }
+    }
+
+    function saveCustomer(details) {
+      try {
+        localStorage.setItem(CUSTOMER_KEY, JSON.stringify(details));
+      } catch (error) { /* ignore */ }
     }
 
     function setQty(id, qty) {
@@ -382,14 +535,21 @@
     }
 
     function applySettings(settings) {
-      const name = String(settings.cafeName || "").trim();
-
+      const name = String(settings.cafeName || "NightBite").trim();
       if (name) {
-        const words = name.split(/\s+/);
-        const last = esc(words.pop());
-        const html = `${esc(words.join(" "))} <span>${last}</span>`.trim();
-        document.querySelectorAll(".brand-text strong").forEach((el) => { el.innerHTML = html; });
-        document.title = `${name} | ${settings.tagline || "Menu"}`;
+        if (name.toLowerCase() === "nightbite") {
+          document.querySelectorAll(".brand-text strong").forEach((el) => {
+            el.innerHTML = `NIGHT<span>BITE</span>`;
+          });
+        } else {
+          const words = name.split(/\s+/);
+          const last = esc(words.pop());
+          const html = `${esc(words.join(" "))} <span>${last}</span>`.trim();
+          document.querySelectorAll(".brand-text strong").forEach((el) => {
+            el.innerHTML = html;
+          });
+        }
+        document.title = `${name} | ${settings.tagline || "Late-Night Hostel Delivery"}`;
       }
 
       if (settings.tagline) {
@@ -420,17 +580,16 @@
 
     function actionMarkup(item) {
       if (item.available === false) {
-        return `<div class="card-actions"><button class="add-btn" type="button" disabled>Sold out</button></div>`;
+        return `<div class="card-actions"><button class="add-btn" type="button" disabled>Sold out tonight</button></div>`;
       }
 
       const qty = qtyOf(item.id);
-
       if (qty > 0) {
         return `
           <div class="card-actions">
             <div class="qty-stepper">
               <button type="button" data-dec="${esc(item.id)}" aria-label="Remove one">−</button>
-              <span>${qty} in order</span>
+              <span>${qty} in cart</span>
               <button type="button" data-inc="${esc(item.id)}" aria-label="Add one">+</button>
             </div>
           </div>`;
@@ -438,7 +597,7 @@
 
       return `
         <div class="card-actions">
-          <button class="add-btn" type="button" data-add="${esc(item.id)}">+ Add to order</button>
+          <button class="add-btn" type="button" data-add="${esc(item.id)}">+ Add to cart</button>
         </div>`;
     }
 
@@ -514,20 +673,28 @@
 
       cartBar.classList.toggle("show", count > 0 && !cartDrawer.classList.contains("show"));
       $("cartBarTotal").textContent = money(total);
-      $("cartBarCount").textContent = `${count} ${count === 1 ? "item" : "items"}`;
+      $("cartBarCount").textContent = `${count} ${count === 1 ? "item" : "items"} in cart`;
 
-      if (!cartDrawer.classList.contains("show")) return;
+      if (!cartDrawer.classList.contains("show") || stopTracking) return;
 
       const body = $("cartBody");
       const foot = $("cartFoot");
+      const savedCustomer = loadSavedCustomer();
 
       if (!cart.length) {
+        const lastOrderId = localStorage.getItem(LAST_ORDER_KEY);
         body.innerHTML = `
           <div class="cart-empty">
-            <strong>Your order is empty</strong>
-            <span>Add something tasty from the menu and it will appear here.</span>
+            <strong>Your cart is empty</strong>
+            <span>Add your late-night cravings from the menu to place an order.</span>
+            ${lastOrderId ? `<div style="margin-top:16px;"><button class="link-btn" type="button" id="resumeLastOrderBtn">📍 Track last order (${esc(lastOrderId)})</button></div>` : ""}
           </div>`;
         foot.innerHTML = "";
+
+        const resumeBtn = $("resumeLastOrderBtn");
+        if (resumeBtn && lastOrderId) {
+          resumeBtn.addEventListener("click", () => openOrderTrackerById(lastOrderId));
+        }
         return;
       }
 
@@ -551,24 +718,38 @@
       }).join("")}</ul>`;
 
       foot.innerHTML = `
-        <div class="cart-field">
-          <label for="orderTable">Table number</label>
-          <input id="orderTable" type="text" inputmode="numeric" maxlength="3"
-            placeholder="e.g. 4" value="${esc(tableParam)}">
+        <div class="cart-form-grid">
+          <div class="cart-field">
+            <label for="orderName">Your Name *</label>
+            <input id="orderName" type="text" maxlength="40"
+              placeholder="e.g. Rahul Sharma" value="${esc(savedCustomer.name || "")}" required>
+          </div>
+          <div class="cart-field">
+            <label for="orderPhone">WhatsApp Phone Number *</label>
+            <input id="orderPhone" type="tel" inputmode="numeric" maxlength="15"
+              placeholder="10-digit WhatsApp number" value="${esc(savedCustomer.phone || "")}" required>
+          </div>
         </div>
         <div class="cart-field">
-          <label for="orderNote">Note for the kitchen (optional)</label>
-          <textarea id="orderNote" maxlength="120" placeholder="No onions, extra spicy…"></textarea>
+          <label for="orderAddress">Hostel / Block / Room / Drop Gate *</label>
+          <input id="orderAddress" type="text" maxlength="100"
+            placeholder="e.g. Boys Hostel B, Room 204 (Drop at Gate 2)"
+            value="${esc(hostelParam || savedCustomer.address || "")}" required>
         </div>
-        ${fbReady ? "" : `<p class="cart-warn">Online ordering isn't connected yet. Add your Firebase keys to <code>firebase-config.js</code> so orders reach the kitchen.</p>`}
+        <div class="cart-field">
+          <label for="orderNote">Instructions for Chef / Rider (optional)</label>
+          <textarea id="orderNote" maxlength="120" placeholder="Call when outside gate, don't ring bell, extra peri-peri…"></textarea>
+        </div>
+        ${fbReady ? "" : `<p class="cart-warn">Firebase isn't connected yet. Add your Firebase keys to <code>firebase-config.js</code> for live kitchen sync.</p>`}
         <div class="cart-sum">
-          <span>Total</span>
+          <span>Total Payable</span>
           <strong>${money(total)}</strong>
         </div>
-        <button class="place-btn" id="placeBtn" type="button">Place order</button>`;
+        <button class="place-btn" id="placeBtn" type="button">Place Order &amp; Get Live ID →</button>`;
     }
 
     function openCart() {
+      resetDrawerView();
       cartDrawer.classList.add("show");
       cartDrawer.setAttribute("aria-hidden", "false");
       cartBackdrop.classList.add("show");
@@ -587,17 +768,20 @@
     }
 
     function resetDrawerView() {
-      $("cartTitle").textContent = "Your order";
-      $("cartSubtitle").textContent = "Freshly made, just for you.";
-      if (stopTracking) { stopTracking(); stopTracking = null; }
+      $("cartTitle").textContent = "Your late-night order";
+      $("cartSubtitle").textContent = "Hot food delivered to your hostel.";
+      if (stopTracking) {
+        stopTracking();
+        stopTracking = null;
+      }
     }
 
-    /* ---------- Ordering ---------- */
+    /* ---------- Ordering & Live Tracker ---------- */
 
     function newLocalOrderId() {
-      const seq = Number(localStorage.getItem("zorkoLocalSeq") || 0) + 1;
-      localStorage.setItem("zorkoLocalSeq", String(seq));
-      return "ZK-" + String(seq).padStart(4, "0");
+      const seq = Number(localStorage.getItem("nightbiteLocalSeq") || 0) + 1;
+      localStorage.setItem("nightbiteLocalSeq", String(seq));
+      return "NB-" + String(seq).padStart(4, "0");
     }
 
     async function nextOrderId() {
@@ -605,18 +789,45 @@
         const counterRef = ref(db, `counters/${CAFE_ID}/orderSeq`);
         const result = await runTransaction(counterRef, (current) => (current || 0) + 1);
         const seq = result.snapshot.val() || Date.now() % 10000;
-        return "ZK-" + String(seq).padStart(4, "0");
+        return "NB-" + String(seq).padStart(4, "0");
       } catch (error) {
-        return "ZK-" + String(Date.now() % 100000).padStart(4, "0");
+        return "NB-" + String(Date.now() % 100000).padStart(4, "0");
       }
     }
 
     async function placeOrder() {
       if (placing || !cart.length) return;
-      placing = true;
 
+      const customerName = ($("orderName")?.value || "").trim();
+      const phoneRaw = ($("orderPhone")?.value || "").trim();
+      const phoneDigits = phoneRaw.replace(/\D/g, "");
+      const address = ($("orderAddress")?.value || "").trim();
+      const note = ($("orderNote")?.value || "").trim();
+
+      if (!customerName) {
+        toast("Please enter your name");
+        $("orderName")?.focus();
+        return;
+      }
+      if (phoneDigits.length < 10) {
+        toast("Please enter a valid 10-digit WhatsApp phone number");
+        $("orderPhone")?.focus();
+        return;
+      }
+      if (!address) {
+        toast("Please enter your hostel / block / delivery address");
+        $("orderAddress")?.focus();
+        return;
+      }
+
+      saveCustomer({ name: customerName, phone: phoneRaw, address });
+
+      placing = true;
       const button = $("placeBtn");
-      if (button) { button.disabled = true; button.textContent = "Sending to kitchen…"; }
+      if (button) {
+        button.disabled = true;
+        button.textContent = "Confirming your order…";
+      }
 
       const items = cart.map((line) => {
         const item = getItem(line.id);
@@ -630,8 +841,6 @@
       });
 
       const total = items.reduce((sum, item) => sum + item.price * item.qty, 0);
-      const table = ($("orderTable")?.value || "").trim();
-      const note = ($("orderNote")?.value || "").trim();
 
       let orderId;
       let savedOnline = false;
@@ -639,105 +848,223 @@
       if (fbReady) {
         try {
           orderId = await nextOrderId();
-          await set(ref(db, `orders/${CAFE_ID}/${orderId}`), {
+          const payload = {
             orderId,
             items,
             total,
             currency: menuData.settings.currency || "₹",
-            table,
+            customerName,
+            phone: phoneRaw,
+            address,
+            table: address,
             note,
-            status: "new",
+            status: "confirmed",
             createdAt: Date.now()
-          });
+          };
+          await set(ref(db, `orders/${CAFE_ID}/${orderId}`), payload);
           savedOnline = true;
         } catch (error) {
-          console.warn("Order failed:", error);
+          console.warn("Order save failed:", error);
           orderId = newLocalOrderId();
         }
       } else {
         orderId = newLocalOrderId();
       }
 
-      const order = { orderId, items, total, table, note, status: "new", createdAt: Date.now() };
+      const order = {
+        orderId,
+        items,
+        total,
+        currency: menuData.settings.currency || "₹",
+        customerName,
+        phone: phoneRaw,
+        address,
+        table: address,
+        note,
+        status: "confirmed",
+        createdAt: Date.now()
+      };
 
-      if (!savedOnline) {
-        try {
-          const local = JSON.parse(localStorage.getItem("zorkoOrders") || "[]");
-          local.unshift(order);
-          localStorage.setItem("zorkoOrders", JSON.stringify(local.slice(0, 30)));
-        } catch (error) { /* ignore */ }
-      }
+      try {
+        localStorage.setItem(LAST_ORDER_KEY, orderId);
+        const local = JSON.parse(localStorage.getItem("nightbiteOrders") || "[]");
+        local.unshift(order);
+        localStorage.setItem("nightbiteOrders", JSON.stringify(local.slice(0, 30)));
+      } catch (error) { /* ignore */ }
 
       cart = [];
       saveCart();
-      cart.forEach(() => {});
       [...grid.querySelectorAll(".menu-card")].forEach((card) => refreshCardAction(card.dataset.id));
 
       showConfirmation(order, savedOnline);
       placing = false;
     }
 
-    function statusLabel(status) {
-      return {
-        new: "Sent to the kitchen",
-        preparing: "Being prepared",
-        ready: "Ready — coming to your table",
-        completed: "Completed",
-        cancelled: "Cancelled"
-      }[status] || "Sent to the kitchen";
+    function renderStepperMarkup(currentStatus) {
+      const normalized = normalizeStatus(currentStatus);
+
+      if (normalized === "cancelled") {
+        return `
+          <div class="tracker-cancelled">
+            <strong>Order Cancelled</strong>
+            <span>Please contact NightBite on WhatsApp if you need help with this order.</span>
+          </div>`;
+      }
+
+      const activeIndex = Math.max(
+        0,
+        STATUS_STEPS.findIndex((step) => step.key === normalized)
+      );
+
+      return `
+        <ol class="order-stepper">
+          ${STATUS_STEPS.map((step, index) => {
+            const state = index < activeIndex ? "is-done" : index === activeIndex ? "is-current" : "";
+            return `
+              <li class="order-step ${state}">
+                <span class="order-step__dot" aria-hidden="true">${index <= activeIndex ? "✓" : index + 1}</span>
+                <div class="order-step__text">
+                  <strong>${esc(step.label)}</strong>
+                  <span>${esc(step.sub)}</span>
+                </div>
+              </li>`;
+          }).join("")}
+        </ol>`;
     }
 
     function showConfirmation(order, savedOnline) {
-      $("cartTitle").textContent = "Order placed";
-      $("cartSubtitle").textContent = order.table ? `Table ${order.table}` : "Thank you!";
+      $("cartTitle").textContent = `Order ${order.orderId}`;
+      $("cartSubtitle").textContent = order.address || "Hostel Delivery";
+
+      const billText = buildWhatsAppBill(order);
+      const encodedBill = encodeURIComponent(billText);
+      const cafePhone = cleanPhone(menuData?.settings?.whatsappNumber || "");
+      const confirmWaHref = cafePhone
+        ? `https://wa.me/${cafePhone}?text=${encodedBill}`
+        : `https://wa.me/?text=${encodedBill}`;
+      const shareWaHref = `https://wa.me/?text=${encodedBill}`;
 
       $("cartBody").innerHTML = `
         <div class="confirm">
-          <div class="confirm-badge" aria-hidden="true">✓</div>
-          <h3>Your order is in!</h3>
-          <p class="confirm-sub">
-            ${savedOnline ? "The kitchen has received it." : "Saved on this device (demo mode)."}
-            Show this order ID to our team if needed.
-          </p>
-
           <div class="order-id-box">
-            <span>Order ID</span>
+            <span>NightBite Order ID</span>
             <strong id="confirmOrderId">${esc(order.orderId)}</strong>
           </div>
 
-          <div class="status-pill" id="confirmStatus" data-status="new">${statusLabel("new")}</div>
+          <div id="trackerHolder" style="margin-top: 16px;">
+            ${renderStepperMarkup(order.status)}
+          </div>
+
+          <div class="wa-actions">
+            <a class="wa-btn wa-btn--primary" id="waConfirmLink" href="${confirmWaHref}" target="_blank" rel="noopener noreferrer">
+              <span>💬</span> Confirm &amp; Track on WhatsApp
+            </a>
+            <a class="wa-btn" id="waBillLink" href="${shareWaHref}" target="_blank" rel="noopener noreferrer">
+              <span>🧾</span> Send Online Bill to WhatsApp
+            </a>
+            <button class="wa-btn" id="copyTrackLinkBtn" type="button">
+              <span>🔗</span> Copy Live Tracking Link
+            </button>
+          </div>
+
+          <div class="delivery-card">
+            <div><span>Student:</span> <strong>${esc(order.customerName || "—")} (${esc(order.phone || "—")})</strong></div>
+            <div><span>Deliver to:</span> <strong>${esc(order.address || order.table || "—")}</strong></div>
+            ${order.note ? `<div><span>Note:</span> <strong>${esc(order.note)}</strong></div>` : ""}
+          </div>
 
           <div class="receipt">
             <ul>
-              ${order.items.map((item) => `
+              ${(order.items || []).map((item) => `
                 <li>
                   <span>${item.qty}× ${esc(item.name)}</span>
                   <b>${money(item.price * item.qty)}</b>
                 </li>`).join("")}
               <li class="receipt-total">
-                <span>Total</span>
+                <span>Total Bill</span>
                 <b>${money(order.total)}</b>
               </li>
             </ul>
           </div>
         </div>`;
 
-      $("cartFoot").innerHTML = `<button class="link-btn" id="backToMenu" type="button">Back to the menu</button>`;
+      $("cartFoot").innerHTML = `<button class="link-btn" id="backToMenu" type="button" style="width:100%;">← Back to menu</button>`;
 
       $("backToMenu").addEventListener("click", () => {
         resetDrawerView();
         closeCart();
       });
 
+      $("copyTrackLinkBtn")?.addEventListener("click", async () => {
+        const trackUrl = buildTrackingUrl(order.orderId);
+        try {
+          await navigator.clipboard.writeText(trackUrl);
+          toast("Tracking link copied!");
+        } catch (error) {
+          prompt("Copy your live tracking link:", trackUrl);
+        }
+      });
+
       if (savedOnline && fbReady) {
+        if (stopTracking) stopTracking();
         stopTracking = onValue(ref(db, `orders/${CAFE_ID}/${order.orderId}`), (snap) => {
-          const value = snap.val();
-          const pill = $("confirmStatus");
-          if (!value || !pill) return;
-          pill.dataset.status = value.status;
-          pill.textContent = statusLabel(value.status);
+          const liveOrder = snap.val();
+          if (!liveOrder) return;
+
+          const holder = $("trackerHolder");
+          if (holder) holder.innerHTML = renderStepperMarkup(liveOrder.status);
+
+          const updatedBill = encodeURIComponent(buildWhatsAppBill(liveOrder));
+          const confirmLink = $("waConfirmLink");
+          const billLink = $("waBillLink");
+          if (confirmLink) {
+            confirmLink.href = cafePhone
+              ? `https://wa.me/${cafePhone}?text=${updatedBill}`
+              : `https://wa.me/?text=${updatedBill}`;
+          }
+          if (billLink) {
+            billLink.href = `https://wa.me/?text=${updatedBill}`;
+          }
         });
       }
+    }
+
+    async function openOrderTrackerById(rawId) {
+      const cleanId = String(rawId || "").trim().toUpperCase();
+      if (!cleanId) return false;
+
+      let foundOrder = null;
+      let isOnline = false;
+
+      if (fbReady) {
+        try {
+          const snap = await get(ref(db, `orders/${CAFE_ID}/${cleanId}`));
+          if (snap.exists()) {
+            foundOrder = snap.val();
+            isOnline = true;
+          }
+        } catch (error) {
+          console.warn("Lookup error:", error);
+        }
+      }
+
+      if (!foundOrder) {
+        try {
+          const local = JSON.parse(localStorage.getItem("nightbiteOrders") || "[]");
+          foundOrder = local.find((o) => String(o.orderId).toUpperCase() === cleanId) || null;
+        } catch (error) { /* ignore */ }
+      }
+
+      if (!foundOrder) return false;
+
+      $("trackDialog").close();
+      cartDrawer.classList.add("show");
+      cartDrawer.setAttribute("aria-hidden", "false");
+      cartBackdrop.classList.add("show");
+      document.body.style.overflow = "hidden";
+
+      showConfirmation(foundOrder, isOnline);
+      return true;
     }
 
     /* ---------- Events ---------- */
@@ -761,8 +1088,6 @@
       if (dec) setQty(dec.dataset.dec, qtyOf(dec.dataset.dec) - 1);
       if (remove) setQty(remove.dataset.remove, 0);
     });
-
-    $("cartBody").addEventListener("submit", (event) => event.preventDefault());
 
     $("cartFoot").addEventListener("click", (event) => {
       if (event.target.closest("#placeBtn")) placeOrder();
@@ -788,6 +1113,35 @@
     $("cartClose").addEventListener("click", closeCart);
     cartBackdrop.addEventListener("click", closeCart);
 
+    /* ---------- Track Order Dialog ---------- */
+
+    const trackDialog = $("trackDialog");
+
+    function openTrackDialog() {
+      const lastId = localStorage.getItem(LAST_ORDER_KEY) || "";
+      $("trackIdInput").value = lastId;
+      $("trackError").hidden = true;
+      trackDialog.showModal();
+      $("trackIdInput").focus();
+    }
+
+    $("trackOpenBtn").addEventListener("click", openTrackDialog);
+    $("heroTrackBtn").addEventListener("click", openTrackDialog);
+    $("trackDialogClose").addEventListener("click", () => trackDialog.close());
+
+    trackDialog.addEventListener("click", (event) => {
+      if (event.target === trackDialog) trackDialog.close();
+    });
+
+    $("trackLookupForm").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      $("trackError").hidden = true;
+      const ok = await openOrderTrackerById($("trackIdInput").value);
+      if (!ok) {
+        $("trackError").hidden = false;
+      }
+    });
+
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape" && cartDrawer.classList.contains("show")) closeCart();
     });
@@ -798,7 +1152,7 @@
     const qrImage = $("qrImage");
     const qrTarget = $("qrTarget");
     const qrImageLink = $("qrImageLink");
-    let qrMode = "table";
+    let qrMode = "hostel";
 
     function buildQrTarget() {
       const base = new URL(window.location.href);
@@ -807,8 +1161,8 @@
 
       if (qrMode === "kitchen") return new URL("kitchen.html", base).href;
 
-      const table = ($("qrTableInput").value || "1").trim();
-      base.searchParams.set("table", table);
+      const hostel = ($("qrHostelInput").value || "").trim();
+      if (hostel) base.searchParams.set("hostel", hostel);
       return base.href;
     }
 
@@ -825,11 +1179,11 @@
     }
 
     $("qrOpen").addEventListener("click", () => {
-      qrMode = "table";
+      qrMode = "hostel";
       document.querySelectorAll(".qr-tabs button").forEach((button) => {
-        button.classList.toggle("is-active", button.dataset.qr === "table");
+        button.classList.toggle("is-active", button.dataset.qr === "hostel");
       });
-      $("qrTableField").hidden = false;
+      $("qrHostelField").hidden = false;
       refreshQr();
       qrDialog.showModal();
     });
@@ -840,13 +1194,12 @@
         document.querySelectorAll(".qr-tabs button").forEach((entry) => {
           entry.classList.toggle("is-active", entry === button);
         });
-        $("qrTableField").hidden = qrMode !== "table";
+        $("qrHostelField").hidden = qrMode !== "hostel";
         refreshQr();
       });
     });
 
-    $("qrTableInput").addEventListener("input", refreshQr);
-
+    $("qrHostelInput").addEventListener("input", refreshQr);
     $("qrClose").addEventListener("click", () => qrDialog.close());
     qrDialog.addEventListener("click", (event) => {
       if (event.target === qrDialog) qrDialog.close();
@@ -860,14 +1213,13 @@
       menuData = await loadMenuData();
 
       if (!menuData || !Array.isArray(menuData.items)) {
-        grid.innerHTML = `<p class="empty-state">We couldn't load the menu right now. Please refresh the page.</p>`;
+        grid.innerHTML = `<p class="empty-state">We couldn't load the NightBite menu right now. Please refresh the page.</p>`;
         resultCount.textContent = "—";
         return;
       }
 
       menuData.settings = menuData.settings || {};
       loadCart();
-
       cart = cart.filter((line) => getItem(line.id));
 
       applySettings(menuData.settings);
@@ -875,6 +1227,11 @@
       renderCards();
       updateMenu();
       renderCartUI();
+
+      if (orderParam) {
+        const opened = await openOrderTrackerById(orderParam);
+        if (!opened) toast(`Order ${orderParam} not found`);
+      }
     }
 
     init();
